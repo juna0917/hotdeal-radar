@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+data/
+output/
+logs/
+.wrangler/
+*.bak*
+*.sqlite
+*.db

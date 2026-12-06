@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Hotdeal Radar Link Helper",
+  "version": "0.2.2",
+  "permissions": [
+    "alarms",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://partners.coupang.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
